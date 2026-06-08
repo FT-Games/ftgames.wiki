@@ -1,0 +1,1 @@
+Mess around and have fun as you become a goofball and do random stuff like use a grappling hook, build random structures or just exist.
